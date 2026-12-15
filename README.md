@@ -1,52 +1,45 @@
-<div align="center">
-  <h1>
-    <a href="https://shervin-babaei.me/">
-      <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=23&amp;duration=2600&amp;pause=1400&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=640&amp;lines=Hi%2C+I%27m+Shervin+Babaei;I+build+web+apps%2C+then+write+about+what+broke" alt="Hi, I'm Shervin Babaei. I build web apps, then write about what broke." />
-    </a>
-  </h1>
+# Hi, I’m Shervin Babaei
 
-  <p><strong>Full-stack developer in Vancouver · BCIT ’27</strong></p>
+**Full-stack developer in Vancouver, BC · Available for full-time roles in May 2027**
 
-  <p>
-    <a href="https://shervin-babaei.me/"><strong>Portfolio</strong></a> ·
-    <a href="https://shervin-babaei.me/Shervin-Babaei-Resume.pdf">Resume</a> ·
-    <a href="https://www.linkedin.com/in/shervin-babaei/">LinkedIn</a> ·
-    <a href="mailto:shervinb22@gmail.com">Email</a>
-  </p>
-</div>
+<img src="./intro.svg" width="520" alt="I build web apps and developer tools. Then I write about what broke." />
 
-## About me
+I’m finishing my Full-Stack Web Development diploma at BCIT. I work mainly with **React, TypeScript, Node.js, Python and PostgreSQL**.
 
-I like tracing what happens between a button click and the database, especially when the app does something I didn’t expect. I also run AI models on my laptop and built a CPU scheduling simulator in C++ to see how different algorithms decide which process runs next.
+[Portfolio](https://shervin-babaei.me/) · [Résumé (PDF)](https://shervin-babaei.me/Shervin-Babaei-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/shervin-babaei/) · [Email](mailto:shervinb22@gmail.com)
 
 ## Selected work
 
+### Traceback
+
+**Published VS Code extension · Solo project**  
+Python, FastAPI, React, TypeScript, SQLite
+
+I built Traceback to help developers understand Python and JavaScript errors while keeping their logs on their own machines. A rule-based parser identifies and groups errors, and a local AI model explains them. I benchmarked the parser across 186 cases.
+
+[VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=ShervinBabaei2007.traceback-debugger) · [Interactive demo](https://shervinbabaei2007.github.io/Traceback/) · [Source code](https://github.com/ShervinBabaei2007/Traceback) · [Benchmark results](https://shervin-babaei.me/work/traceback)
+
 ### Tu-Do
 
-**Sponsorship tracker for the Tri-Cities Chamber of Commerce · Technical lead**
+**Development lead · BCIT client project for the Tri-Cities Chamber of Commerce**  
+Next.js, React, TypeScript, Vitest
 
-I led development on a six-person BCIT team and built the review step where staff compare suggested tasks against the original contract, edit them, and choose which ones go on the calendar.
+I led development on a six-person team building a sponsorship tracker. I built the review step where staff can check a suggested deadline against the exact sentence in the contract, edit it and decide whether to add it to the shared calendar.
 
-<a href="https://shervin-babaei.me/work/tu-do">
-  <img src="https://shervin-babaei.me/projects/tu-do-review.webp" alt="Tu-Do’s task review screen shows a suggested logo deadline, its source contract sentence, and controls to save, edit, or dismiss the task." width="680" />
-</a>
-
-[Case study](https://shervin-babaei.me/work/tu-do) · [Team repo](https://github.com/Tinabcit/IDSP-3380-Group-6) · [My pull request](https://github.com/Tinabcit/IDSP-3380-Group-6/pull/41)
+[My pull request](https://github.com/Tinabcit/IDSP-3380-Group-6/pull/41) · [Team repository](https://github.com/Tinabcit/IDSP-3380-Group-6) · [Case study](https://shervin-babaei.me/work/tu-do)
 
 ### SignalDesk
 
-**News coverage comparison · Solo project**
+**News coverage comparison · Solo project**  
+Python, FastAPI, React, TypeScript, PostgreSQL
 
-I built a Python pipeline and React dashboard that group reports about the same event. The example below compares 12 reports from nine outlets about a Microsoft outage, separating shared claims from figures that only one outlet reported.
+I built a pipeline that groups reports about the same event and a dashboard that shows where sources agree or disagree. In one example, readers can compare 12 reports from nine outlets covering a Microsoft outage and see which figures came from a single source.
 
-<a href="https://shervin-babaei.me/work/signaldesk">
-  <img src="https://shervin-babaei.me/projects/signaldesk-brief.webp" alt="SignalDesk’s Microsoft outage brief shows shared claims on the left and differences in coverage on the right." width="680" />
-</a>
+[Source code](https://github.com/ShervinBabaei2007/SignalDesk) · [Case study](https://shervin-babaei.me/work/signaldesk)
 
-[Demo](https://signaldesk-lemon.vercel.app/) · [Case study](https://shervin-babaei.me/work/signaldesk) · [Source code](https://github.com/ShervinBabaei2007/SignalDesk)
+## Engineering notes
 
-## Engineering writeups
+- [The race condition in SkillMatch’s attend route](https://shervin-babaei.me/writeups/skillmatch-attend-race-condition) — I tested the fix by sending eight simultaneous requests for one remaining seat.
+- [How one blocking call froze my Discord bot](https://shervin-babaei.me/writeups/one-blocking-call-froze-my-bot) — A local model was generating one reply, and everyone else had to wait. I traced the problem to a blocking HTTP call and moved it to a worker thread.
 
-My Discord bot stopped answering everyone while a local model generated one reply. I traced it to a blocking HTTP call inside an async function and moved the call to a worker thread.
-
-[How one blocking call froze my Discord bot](https://shervin-babaei.me/writeups/one-blocking-call-froze-my-bot) · [All writeups](https://shervin-babaei.me/writeups)
+[All writeups](https://shervin-babaei.me/writeups)

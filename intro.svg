@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="86" viewBox="0 0 520 86">
+<title>I build web apps and developer tools. Then I write about what broke.</title>
+<style>
+text{font: 600 19px monospace;fill:#f6f2eb}
+.prompt{fill:#ff996b}
+.caret{opacity:0;fill:#ff996b}
+@media (prefers-reduced-motion:no-preference){
+.typed{animation:reveal var(--time) steps(var(--count),end) var(--delay) both}
+.caret{animation:move var(--time) steps(var(--count),end) var(--delay) both,show var(--time) linear var(--delay)}
+@keyframes reveal{from{clip-path:inset(0 100% 0 0) fill-box}to{clip-path:inset(0) fill-box}}
+@keyframes move{from{transform:translateX(0)}to{transform:translateX(var(--end))}}
+@keyframes show{0%,100%{opacity:1}}
+}
+.typed{transform-box:fill-box}
+</style>
+<rect width="520" height="86" rx="12" fill="#21201e"/>
+<g style="--time:2.035s;--delay:0.12s;--count:37;--end:444px">
+<text class="prompt" x="16" y="34">&gt;</text>
+<text class="typed" x="40" y="34" textLength="444" lengthAdjust="spacingAndGlyphs">I build web apps and developer tools.</text>
+<rect class="caret" x="40" y="18" width="2" height="20"/>
+</g>
+<g style="--time:1.650s;--delay:2.5s;--count:30;--end:360px">
+<text class="prompt" x="16" y="66">&gt;</text>
+<text class="typed" x="40" y="66" textLength="360" lengthAdjust="spacingAndGlyphs">Then I write about what broke.</text>
+<rect class="caret" x="40" y="50" width="2" height="20"/>
+</g>
+</svg>
