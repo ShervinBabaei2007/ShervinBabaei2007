@@ -8,7 +8,7 @@
 </picture>
 
 
-[**Portfolio**](https://shervin-babaei.me/) · [Résumé (PDF)](https://shervin-babaei.me/Shervin-Babaei-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/shervin-babaei/) · [Email](mailto:shervinb22@gmail.com)
+[**Portfolio**](https://shervin-babaei.me/) · [Resume (PDF)](https://shervin-babaei.me/Shervin-Babaei-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/shervin-babaei/) · [Email](mailto:shervinb22@gmail.com)
 
 <p>
   <img src="./assets/icons/typescript.svg" width="30" height="30" alt="TypeScript" title="TypeScript"> &nbsp;
