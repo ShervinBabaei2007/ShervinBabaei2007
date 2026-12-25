@@ -1,6 +1,6 @@
 # Hi, I’m Shervin Babaei
 
-**Full-stack developer** · Vancouver, BC · BCIT ’27 · Available May 2027
+**Full-stack developer** · Vancouver, BC · BCIT ’27 · Graduating May 2027 · Open to relocations
 
 <picture>
   <source media="(max-width: 720px)" srcset="./intro-mobile.svg">
@@ -9,6 +9,8 @@
 
 
 [**Portfolio**](https://shervin-babaei.me/) · [Resume (PDF)](https://shervin-babaei.me/Shervin-Babaei-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/shervin-babaei/) · [Email](mailto:shervinb22@gmail.com)
+
+Based in Vancouver and open to relocations. Seeking full-time new-grad software engineering roles, full-stack or backend. Legally authorized to work in Canada without sponsorship.
 
 <p>
   <img src="./assets/icons/typescript.svg" width="30" height="30" alt="TypeScript" title="TypeScript"> &nbsp;
@@ -36,7 +38,7 @@
     <td width="29%" align="center"><img src="./assets/tu-do.webp" width="250" alt=""></td>
     <td valign="middle">
       <strong><a href="https://shervin-babaei.me/work/tu-do">Tu-Do</a></strong><br>
-      I led development on a six-person team building a sponsorship tracker for the Tri-Cities Chamber of Commerce.<br>
+      Developer on a six-person BCIT client team building a sponsorship tracker for the Tri-Cities Chamber of Commerce; authored 35 of 75 merged pull requests.<br>
       <a href="https://github.com/Tinabcit/IDSP-3380-Group-6/pull/41">My pull request</a> · <a href="https://github.com/Tinabcit/IDSP-3380-Group-6">Team repository</a>
     </td>
   </tr>
@@ -49,6 +51,12 @@
     </td>
   </tr>
 </table>
+
+## Open source
+
+- [apify/crawlee#4163](https://github.com/apify/crawlee/pull/4163): merged a documentation fix for `keepAlive` and `stop()` draining behaviour.
+
+Based in Vancouver and open to relocations. Seeking full-time new-grad software engineering roles, full-stack or backend. Legally authorized to work in Canada without sponsorship.
 
 ## Debugging notes
 
