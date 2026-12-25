@@ -56,8 +56,6 @@ Based in Vancouver and open to relocations. Seeking full-time new-grad software 
 
 - [apify/crawlee#4163](https://github.com/apify/crawlee/pull/4163): merged a documentation fix for `keepAlive` and `stop()` draining behaviour.
 
-Based in Vancouver and open to relocations. Seeking full-time new-grad software engineering roles, full-stack or backend. Legally authorized to work in Canada without sponsorship.
-
 ## Debugging notes
 
 - [Eight requests, one seat left. How I fixed a race condition in SkillMatch](https://shervin-babaei.me/writeups/skillmatch-attend-race-condition)
